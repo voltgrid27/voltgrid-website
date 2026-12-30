@@ -105,6 +105,16 @@
     .benefit .check { flex: 0 0 22px; margin-top: 2px; }
     .benefit strong { display: block; color: var(--green-deep); font-size: 14px; }
     .benefit small { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+
+    .portfolio { background: #fff; }
+    .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+    .project-photo { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--mint); }
+    .project-body { padding: 20px 21px 22px; }
+    .project-type { color: var(--green); font-size: 11px; font-weight: 850; letter-spacing: 1.1px; text-transform: uppercase; }
+    .project-body h3 { margin: 7px 0 6px; color: var(--green-deep); font-size: 18px; }
+    .project-body p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
+
     .steps { display: grid; grid-template-columns: repeat(3,1fr); gap: 30px; counter-reset: step; }
     .step { position: relative; padding: 6px 12px 10px 0; }
     .step-number { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: var(--mint); color: var(--green-dark); font-weight: 850; }
@@ -130,6 +140,7 @@
       .why-grid { grid-template-columns: 1fr; gap: 38px; }
       .why-panel { min-height: 280px; }
       .services { grid-template-columns: 1fr 1fr; }
+      .portfolio-grid { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 580px) {
       .wrap { width: min(100% - 34px, var(--max)); }
@@ -146,7 +157,7 @@
       .floating-tag.one { top: 10px; right: -4px; }
       .floating-tag.two { bottom: 12px; left: -4px; }
       section { padding: 68px 0; }
-      .services, .steps { grid-template-columns: 1fr; }
+      .services, .steps, .portfolio-grid { grid-template-columns: 1fr; }
       .service-card { padding: 24px; }
       .benefits { grid-template-columns: 1fr; gap: 16px; }
       .cta-band { padding-bottom: 65px; }
@@ -258,6 +269,35 @@
       </div>
     </section>
 
+
+    <section class="portfolio" id="portfolio">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Werk uit de praktijk</div>
+          <h2>Een kijkje in mijn werk.</h2>
+          <p>Een selectie van elektrotechnische installaties uit de praktijk. Ik breid dit portfolio de komende tijd verder uit met eigen projecten en foto's.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <img class="project-photo" src="assets/portfolio-groepenkast-01.jpg" alt="Overzicht van een uitgebreide groepenkast en meterkastinstallatie" loading="lazy">
+            <div class="project-body">
+              <div class="project-type">Groepenkasten & meterkast</div>
+              <h3>Uitgebreide elektrische installatie</h3>
+              <p>Een overzicht van een uitgebreide installatie met meerdere groepenkastmodules en meetvoorzieningen.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img class="project-photo" src="assets/portfolio-zaptec-go-2.jpg" alt="Zaptec Go 2 laadstation gemonteerd aan de gevel naast een elektrische auto" loading="lazy">
+            <div class="project-body">
+              <div class="project-type">Laadpalen · Zaptec</div>
+              <h3>Zaptec Go 2 aan de gevel</h3>
+              <p>Een Zaptec Go 2 laadstation, gemonteerd aan de gevel bij een eigen oprit. Compact laden direct bij de woning.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="laadbeheer" style="background:#f5f8f5;">
       <div class="wrap">
         <div class="section-head">
@@ -311,12 +351,12 @@
     <section id="werkwijze">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">Zo werken we</div>
+          <div class="eyebrow">Mijn werkwijze</div>
           <h2>Van eerste vraag tot nette installatie.</h2>
           <p>Een helder traject, met aandacht voor jouw situatie en de details van de installatie.</p>
         </div>
         <div class="steps">
-          <div class="step"><div class="step-number">01</div><h3>We bespreken je wensen</h3><p>Je vertelt wat je wilt laten installeren of aanpassen. Ik denk met je mee en bekijk wat technisch en praktisch verstandig is.</p></div>
+          <div class="step"><div class="step-number">01</div><h3>Ik bespreek je wensen</h3><p>Je vertelt wat je wilt laten installeren of aanpassen. Ik denk met je mee en bekijk wat technisch en praktisch verstandig is.</p></div>
           <div class="step"><div class="step-number">02</div><h3>Je ontvangt een duidelijke offerte</h3><p>Ik geef advies en omschrijf vooraf de werkzaamheden en kosten, zodat je weet waar je aan toe bent.</p></div>
           <div class="step"><div class="step-number">03</div><h3>Ik installeer en test</h3><p>Ik voer het werk netjes uit, controleer de installatie en geef uitleg over de werking.</p></div>
         </div>
@@ -351,7 +391,7 @@
           <p class="footer-intro">Ik help je met laadpalen, moderne groepenkasten en aanvullende elektrotechnische werkzaamheden. Persoonlijk advies en vakkundige uitvoering.</p>
         </div>
         <nav class="footer-nav" aria-label="Footernavigatie">
-          <a href="#diensten">Diensten</a><a href="#over">Over mij</a><a href="#werkwijze">Werkwijze</a><a href="#contact">Contact</a>
+          <a href="#diensten">Diensten</a><a href="#portfolio">Portfolio</a><a href="#over">Over mij</a><a href="#werkwijze">Werkwijze</a><a href="#contact">Contact</a>
         </nav>
       </div>
       <div class="footer-bottom">
